@@ -9,12 +9,11 @@ Sortie : un nombre réel
 Utilisé par les neurones de la couche d'entrée et des couches cachées.
 
 ## Fonction identité
+Fonction classique  
+f(x) = x  
 *** 
-> Fonction classique
-f(x) = x
-*** 
-> Fonction dérivée
-f'(x) = 1
+> Fonction dérivée  
+f'(x) = 1  
 *** 
 > pour les neurones de la couche d'entrée
 
