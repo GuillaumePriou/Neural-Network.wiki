@@ -68,4 +68,12 @@ L'outil mis en œuvre est mermaid : https://github.com/knsv/mermaid un script qu
 Voici un lien vers un éditeur en ligne : https://mermaidjs.github.io/mermaid-live-editor/
 Il existe aussi des plugins pour divers éditeur de texte.
 
+###Diagramme de classe
+
 ![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
+
+###Diagramme d'activité
+
+![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
+![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
+ 	diag_activity_RN_1.PNG
