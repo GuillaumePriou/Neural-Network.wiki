@@ -70,12 +70,12 @@ Il existe aussi des plugins pour divers éditeur de texte.
 
 ### Diagramme de classe
 
-![Diagramme de Classe](../UML/diag_class_RN.png)
+![Diagramme de Classe](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_class_RN.png)
 
 ### Diagramme d'activité
 Voici quelques diagrammes d'activités récapitulant les appels de fonctions dans les tests unitaires
 
-![Diag Activity 1](../UML/diag_activity_RN_1.png)
-![Diag Activity 2](../UML/diag_activity_RN_2.png)
-![Diag Activity 3](../UML/diag_activity_RN_3.png)
+![Diag Activity 1](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_activity_RN_1.png)
+![Diag Activity 2](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_activity_RN_2.png)
+![Diag Activity 3](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_activity_RN_3.png)
  	
