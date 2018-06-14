@@ -59,3 +59,12 @@ L'objet réseau neuronal a pour rôle de gérer les flux de données transitant 
 L'objet réseau neuronal est aussi chargé de faire l'apprentissage de l'ensemble du réseau neuronal : calcul de la prédiction, calcul de l'erreur de prédiction, rétro-propagation de l'erreur à travers le réseau.
 
 ### L'interface DataSet
+
+#### Diagramme UML
+
+Pour simplifier la conception nous avons utilisé différents diagrammes UML.
+L'outil mis en œuvre est mermaid : https://github.com/knsv/mermaid un script qui permet de créer différents types de diagramme grâce au langage MarkDown.
+
+Voici un lien vers un éditeur en ligne : https://mermaidjs.github.io/mermaid-live-editor/
+Il existe aussi des plugins pour divers éditeur de texte.
+
