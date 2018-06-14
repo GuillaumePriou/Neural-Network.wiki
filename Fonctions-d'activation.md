@@ -28,3 +28,5 @@ Sortie : vecteur de réels
 Utilisé par les neurones de la couche de sortie.
 
 **** Fonction SoftMax
+
+[Lien Wikipedia Fonction SoftMax](https://en.wikipedia.org/wiki/Softmax_function)
