@@ -8,12 +8,12 @@ Sortie : un nombre réel
 
 Utilisé par les neurones de la couche d'entrée et des couches cachées.
 
-**** Fonction identité
+** Fonction identité
 f(x) = x
 f'(x) = 1
 > pour les neurones de la couche d'entrée
 
-**** Fonction logistique
+** Fonction logistique
 > Fonction classique
 ![fonction logistique](https://wikimedia.org/api/rest_v1/media/math/render/svg/8baadcc111f76e63119d1ca1a34c1d1186ed3678)
 > Fonction dérivée
