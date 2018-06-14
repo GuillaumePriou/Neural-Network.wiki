@@ -60,7 +60,7 @@ L'objet réseau neuronal est aussi chargé de faire l'apprentissage de l'ensembl
 
 ### L'interface DataSet
 
-#### Diagramme UML
+## Diagramme UML
 
 Pour simplifier la conception nous avons utilisé différents diagrammes UML.
 L'outil mis en œuvre est mermaid : https://github.com/knsv/mermaid un script qui permet de créer différents types de diagramme grâce au langage MarkDown.
