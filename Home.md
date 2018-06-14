@@ -73,7 +73,9 @@ Il existe aussi des plugins pour divers éditeur de texte.
 ![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
 
 ###Diagramme d'activité
+Voici quelques diagrammes d'activités récapitulant les appels de fonctions dans les tests unitaires
 
-![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
-![Diagramme de Classe](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_class_RN.png)
- 	diag_activity_RN_1.PNG
+![Diag Activity 1](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_activity_RN_1.PNG)
+![Diag Activity 2](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_activity_RN_2.PNG)
+![Diag Activity 3](https://github.com/GuillaumePriou/Neural-Network/blob/master/UML/diag_activity_RN_3.PNG)
+ 	
