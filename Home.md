@@ -60,6 +60,12 @@ L'objet réseau neuronal est aussi chargé de faire l'apprentissage de l'ensembl
 
 ### L'interface DataSet
 
+## Analyse fonctionnel de notre Réseau neuronal
+
+Voici une carte heuristique qui représente les diverses fonctionnalités offerte par notre réseau neuronal :
+
+![carte heuristique RN](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/mindmap/RN.png)
+
 ## Diagramme UML
 
 Pour simplifier la conception nous avons utilisé différents diagrammes UML.
