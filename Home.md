@@ -64,7 +64,7 @@ L'objet réseau neuronal est aussi chargé de faire l'apprentissage de l'ensembl
 
 Voici une carte heuristique qui représente les diverses fonctionnalités offerte par notre réseau neuronal :
 
-![carte heuristique RN](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/mindmap/RN.png)
+![carte heuristique RN](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/mindmap/RN_sp.png)
 
 ## Diagramme UML
 
@@ -77,6 +77,10 @@ Il existe aussi des plugins pour divers éditeur de texte.
 ### Diagramme de classe
 
 ![Diagramme de Classe](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_class_RN.png)
+
+### Diagramme de flux
+
+![Diagramme de Classe](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/flowchart_init.png)
 
 ### Diagramme d'activité
 Voici quelques diagrammes d'activités récapitulant les appels de fonctions dans les tests unitaires
