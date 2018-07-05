@@ -76,9 +76,13 @@ Il existe aussi des plugins pour divers éditeur de texte.
 
 ### Diagramme de classe
 
+Voici un diagramme de classe qui représente les différents liens entre nos structure C  
+
 ![Diagramme de Classe](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/diag_class_RN.png)
 
 ### Diagramme de flux
+
+Voici un diagramme de flux qui représente l'initialisation de la structure du RN  
 
 ![Diagramme de Classe](https://raw.githubusercontent.com/wiki/GuillaumePriou/Neural-Network/UML/flowchart_init.png)
 
